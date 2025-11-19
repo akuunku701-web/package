@@ -1,0 +1,14 @@
+{
+  "6285143835394@s.whatsapp.net": {
+    "timezone": "Asia/Makassar",
+    "manualTimeOffset": 0,
+    "useManualTime": false,
+    "autoDetectTime": true
+  },
+  "6285757059483@s.whatsapp.net": {
+    "timezone": "Asia/Makassar",
+    "manualTimeOffset": 0,
+    "useManualTime": false,
+    "autoDetectTime": true
+  }
+}

@@ -1,0 +1,386 @@
+{
+  "mudah": {
+    "hewan": [
+      {
+        "word": "KUCING",
+        "hint": "Hewan peliharaan suka mengeong"
+      },
+      {
+        "word": "ANJING",
+        "hint": "Hewan setia sahabat manusia"
+      },
+      {
+        "word": "SAPI",
+        "hint": "Hewan beri susu dan daging"
+      },
+      {
+        "word": "AYAM",
+        "hint": "Hewan berkokok pagi hari"
+      },
+      {
+        "word": "IKAN",
+        "hint": "Hidup di air bernafas dengan insang"
+      },
+      {
+        "word": "BURUNG",
+        "hint": "Hewan bersayap bisa terbang"
+      },
+      {
+        "word": "KAMBING",
+        "hint": "Hewan mengembik suka makan rumput"
+      },
+      {
+        "word": "BEBEK",
+        "hint": "Unggas berenang di kolam"
+      },
+      {
+        "word": "KELINCI",
+        "hint": "Hewan lucu telinga panjang"
+      },
+      {
+        "word": "KUDA",
+        "hint": "Hewan tunggangannya berkaki empat"
+      }
+    ],
+    "benda": [
+      {
+        "word": "MEJA",
+        "hint": "Tempat menulis dan makan"
+      },
+      {
+        "word": "KURSI",
+        "hint": "Tempat duduk di ruangan"
+      },
+      {
+        "word": "BUKU",
+        "hint": "Kumpulan kertas untuk membaca"
+      },
+      {
+        "word": "PENA",
+        "hint": "Alat tulis dengan tinta"
+      },
+      {
+        "word": "PINTU",
+        "hint": "Untuk masuk dan keluar ruangan"
+      },
+      {
+        "word": "JENDELA",
+        "hint": "Tempat lihat keluar rumah"
+      },
+      {
+        "word": "LAMPU",
+        "hint": "Alat penerangan ruangan"
+      },
+      {
+        "word": "SENDOK",
+        "hint": "Alat makan untuk kuah"
+      },
+      {
+        "word": "PIRING",
+        "hint": "Wadah makan nasi"
+      },
+      {
+        "word": "GELAS",
+        "hint": "Wadah minum air"
+      }
+    ],
+    "buah": [
+      {
+        "word": "APEL",
+        "hint": "Buah bulat merah atau hijau"
+      },
+      {
+        "word": "PISANG",
+        "hint": "Buah panjang kuning kulitnya"
+      },
+      {
+        "word": "JERUK",
+        "hint": "Buah bulat rasa asam manis"
+      },
+      {
+        "word": "ANGGUR",
+        "hint": "Buah kecil bergerombol manis"
+      },
+      {
+        "word": "MANGGA",
+        "hint": "Raja buah dari Indonesia"
+      },
+      {
+        "word": "SEMANGKA",
+        "hint": "Buah besar berair merah"
+      },
+      {
+        "word": "MELON",
+        "hint": "Buah bulat hijau manis"
+      },
+      {
+        "word": "PEPAYA",
+        "hint": "Buah oranye biji hitam"
+      },
+      {
+        "word": "DURIAN",
+        "hint": "Raja buah berduri bau khas"
+      },
+      {
+        "word": "NANAS",
+        "hint": "Buah bersisik kuning asam"
+      }
+    ]
+  },
+  "normal": {
+    "hewan": [
+      {
+        "word": "GAJAH",
+        "hint": "Hewan terbesar di darat berbelalai"
+      },
+      {
+        "word": "HARIMAU",
+        "hint": "Kucing besar berloreng orange"
+      },
+      {
+        "word": "JERAPAH",
+        "hint": "Hewan berleher sangat panjang"
+      },
+      {
+        "word": "ZEBRA",
+        "hint": "Kuda loreng hitam putih"
+      },
+      {
+        "word": "SINGA",
+        "hint": "Raja hutan berambut lebat"
+      },
+      {
+        "word": "PINGUIN",
+        "hint": "Burung tidak terbang hidup di es"
+      },
+      {
+        "word": "PANDA",
+        "hint": "Beruang hitam putih makan bambu"
+      },
+      {
+        "word": "KOALA",
+        "hint": "Hewan Australia tidur di pohon"
+      },
+      {
+        "word": "KANCIL",
+        "hint": "Hewan kecil cerdik dari dongeng"
+      },
+      {
+        "word": "ULAR",
+        "hint": "Reptil panjang tidak berkaki"
+      }
+    ],
+    "benda": [
+      {
+        "word": "KOMPUTER",
+        "hint": "Alat elektronik untuk bekerja"
+      },
+      {
+        "word": "HANDPHONE",
+        "hint": "Alat komunikasi genggam"
+      },
+      {
+        "word": "TELEVISI",
+        "hint": "Media hiburan keluarga"
+      },
+      {
+        "word": "KULKAS",
+        "hint": "Penyimpan makanan agar dingin"
+      },
+      {
+        "word": "KIPASANGIN",
+        "hint": "Pemberi angin sejuk"
+      },
+      {
+        "word": "KEYBOARD",
+        "hint": "Alat ketik komputer"
+      },
+      {
+        "word": "SEPEDA",
+        "hint": "Kendaraan roda dua kayuh"
+      },
+      {
+        "word": "PAYUNG",
+        "hint": "Pelindung hujan dan panas"
+      },
+      {
+        "word": "KAMERA",
+        "hint": "Alat mengabadikan momen"
+      },
+      {
+        "word": "LAPTOP",
+        "hint": "Komputer portable lipat"
+      }
+    ],
+    "negara": [
+      {
+        "word": "INDONESIA",
+        "hint": "Negara kepulauan terbesar"
+      },
+      {
+        "word": "MALAYSIA",
+        "hint": "Tetangga Indonesia di utara"
+      },
+      {
+        "word": "SINGAPURA",
+        "hint": "Negara kota kecil makmur"
+      },
+      {
+        "word": "THAILAND",
+        "hint": "Negeri gajah putih"
+      },
+      {
+        "word": "JEPANG",
+        "hint": "Negeri matahari terbit"
+      },
+      {
+        "word": "AUSTRALIA",
+        "hint": "Benua dan negara kangguru"
+      },
+      {
+        "word": "VIETNAM",
+        "hint": "Negara tetangga kopi enak"
+      },
+      {
+        "word": "FILIPINA",
+        "hint": "Negara seribu pulau"
+      },
+      {
+        "word": "BRUNEI",
+        "hint": "Negara kecil kaya minyak"
+      },
+      {
+        "word": "KOREA",
+        "hint": "Negara K-Pop dan drama"
+      }
+    ]
+  },
+  "sulit": {
+    "hewan": [
+      {
+        "word": "KOMODO",
+        "hint": "Kadal raksasa asli Indonesia"
+      },
+      {
+        "word": "CENDRAWASIH",
+        "hint": "Burung surga dari Papua"
+      },
+      {
+        "word": "TAPIR",
+        "hint": "Hewan bermoncong panjang"
+      },
+      {
+        "word": "OKAPI",
+        "hint": "Hewan mirip zebra dan jerapah"
+      },
+      {
+        "word": "AXOLOTL",
+        "hint": "Salamander Meksiko bisa regenerasi"
+      },
+      {
+        "word": "TARSIUS",
+        "hint": "Primata mata besar Sulawesi"
+      },
+      {
+        "word": "ANOA",
+        "hint": "Kerbau kecil endemik Sulawesi"
+      },
+      {
+        "word": "BABIRUSA",
+        "hint": "Babi bertaring unik Sulawesi"
+      },
+      {
+        "word": "PLATIPUS",
+        "hint": "Mamalia berparuh bebek"
+      },
+      {
+        "word": "ARMADILLO",
+        "hint": "Hewan berperisai dari Amerika"
+      }
+    ],
+    "benda": [
+      {
+        "word": "MIKROSKOP",
+        "hint": "Alat untuk melihat benda kecil"
+      },
+      {
+        "word": "TELESKOP",
+        "hint": "Alat untuk melihat benda langit"
+      },
+      {
+        "word": "SEISMOGRAF",
+        "hint": "Alat pencatat getaran gempa"
+      },
+      {
+        "word": "BAROMETER",
+        "hint": "Alat pengukur tekanan udara"
+      },
+      {
+        "word": "SPEKTROMETER",
+        "hint": "Alat analisis spektrum cahaya"
+      },
+      {
+        "word": "TERMOMETER",
+        "hint": "Alat pengukur suhu"
+      },
+      {
+        "word": "HIGROMETER",
+        "hint": "Alat ukur kelembaban udara"
+      },
+      {
+        "word": "ANEMOMETER",
+        "hint": "Alat pengukur kecepatan angin"
+      },
+      {
+        "word": "AMPEREMETER",
+        "hint": "Alat ukur arus listrik"
+      },
+      {
+        "word": "VOLTMETER",
+        "hint": "Alat ukur tegangan listrik"
+      }
+    ],
+    "tokoh": [
+      {
+        "word": "ALBERTEINSTEIN",
+        "hint": "Fisikawan teori relativitas"
+      },
+      {
+        "word": "LEONARDODAVINCI",
+        "hint": "Pelukis Mona Lisa serba bisa"
+      },
+      {
+        "word": "WILLIAMSHAKESPEARE",
+        "hint": "Pengarang drama terkenal"
+      },
+      {
+        "word": "MARIECURIE",
+        "hint": "Penemu radium peraih Nobel"
+      },
+      {
+        "word": "NIKOLATESLA",
+        "hint": "Penemu arus listrik AC"
+      },
+      {
+        "word": "ISAACNEWTON",
+        "hint": "Penemu hukum gravitasi"
+      },
+      {
+        "word": "CHARLESDARWIN",
+        "hint": "Pencetus teori evolusi"
+      },
+      {
+        "word": "STEPHENKING",
+        "hint": "Penulis novel horor terkenal"
+      },
+      {
+        "word": "BEETHOVEN",
+        "hint": "Komponis musik klasik"
+      },
+      {
+        "word": "PICASSO",
+        "hint": "Pelukis kubisme terkenal"
+      }
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "6285143835394@s.whatsapp.net": {
+    "normal": [
+      "BRUNEI",
+      "PINGUIN",
+      "FILIPINA",
+      "KAMERA",
+      "KANCIL"
+    ],
+    "mudah": [
+      "MANGGA",
+      "MEJA",
+      "GELAS",
+      "SAPI",
+      "KUDA",
+      "MELON"
+    ]
+  },
+  "6285757059483@s.whatsapp.net": {
+    "normal": [
+      "KOREA"
+    ]
+  },
+  "639309146575@s.whatsapp.net": {
+    "sulit": [
+      "ARMADILLO",
+      "LEONARDODAVINCI"
+    ],
+    "mudah": [
+      "PEPAYA",
+      "KUCING"
+    ],
+    "normal": [
+      "PANDA",
+      "KAMERA",
+      "KOALA",
+      "AUSTRALIA",
+      "MALAYSIA",
+      "ZEBRA",
+      "ULAR"
+    ]
+  }
+}
